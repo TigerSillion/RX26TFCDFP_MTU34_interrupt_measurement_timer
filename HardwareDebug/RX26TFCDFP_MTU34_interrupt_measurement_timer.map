@@ -1,0 +1,115 @@
+Renesas Optimizing Linker (V3.05.00 )             15-Oct-2025 10:02:07
+
+*** Options ***
+
+-subcommand=LinkerRX26TFCDFP_MTU34_interrupt_measurement_timer.tmp
+-MAKEUD="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\HardwareDebug/RX26TFCDFP_MTU34_interrupt_measurement_timer_l.ud" 
+-noprelink 
+-input=".\src\RX26TFCDFP_MTU34_interrupt_measurement_timer.obj"
+-input=".\src/smc_gen/Config_CMTW0\Config_CMTW0.obj"
+-input=".\src/smc_gen/Config_CMTW0\Config_CMTW0_user.obj"
+-input=".\src/smc_gen/Config_MTU3_MTU4\Config_MTU3_MTU4.obj"
+-input=".\src/smc_gen/Config_MTU3_MTU4\Config_MTU3_MTU4_user.obj"
+-input=".\src/smc_gen/Config_PORT\Config_PORT.obj"
+-input=".\src/smc_gen/Config_PORT\Config_PORT_user.obj"
+-input=".\src/smc_gen/general\r_cg_hardware_setup.obj"
+-input=".\src/smc_gen/general\r_smc_cgc.obj"
+-input=".\src/smc_gen/general\r_smc_cgc_user.obj"
+-input=".\src/smc_gen/general\r_smc_interrupt.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rx26t\hwsetup.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\dbsct.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\lowlvl.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\lowsrc.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\mcu_locks.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_cpu.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_interrupts.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_locking.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_mcu_startup.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_software_interrupt.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_rx_intrinsic_functions.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\resetprg.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\sbrk.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rx26t\mcu_clocks.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rx26t\mcu_init.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rx26t\mcu_interrupts.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rx26t\mcu_mapped_interrupts.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rx26t\vecttbl.obj"
+-input=".\src/smc_gen/r_pincfg\Pin.obj"
+-library=".\RX26TFCDFP_MTU34_interrupt_measurement_timer.lib"
+-start=SU,SI,B_1,R_1,B_2,R_2,B,R/04,PResetPRG,C_1,C_2,C,C$*,D*,W*,L,P/0FFF80000,EXCEPTVECT/0FFFFFF80,RESETVECT/0FFFFFFFC
+-output="RX26TFCDFP_MTU34_interrupt_measurement_timer.abs" 
+-form=absolute 
+-nomessage 
+-vect=_undefined_interrupt_source_isr 
+-list=RX26TFCDFP_MTU34_interrupt_measurement_timer.map 
+-nooptimize 
+-rom=D=R,D_1=R_1,D_2=R_2 
+-cpu=RAM=00000000-0000ffff,FIX=00080000-00083fff,FIX=00086000-00087fff,FIX=00088000-0009ffff,FIX=000a0000-000a3fff,FIX=000a6000-000bffff,FIX=000c0000-000dffff,FIX=000e0000-000fffff,ROM=00100000-00103fff,RAM=00120040-001200af,FIX=007fb174-007fb177,FIX=007fb17c-007fb17f,FIX=007fb1e4-007fb1eb,FIX=007fe000-007fffff,ROM=fff80000-ffffffff 
+-nologo
+
+*** Error information ***
+
+*** Mapping List ***
+
+SECTION                            START      END         SIZE   ALIGN
+SU
+                                  00000004  00001003      1000   4
+SI
+                                  00001004  00001403       400   4
+B_1
+                                  00001404  0000142c        29   1
+R_1
+                                  0000142d  0000147e        52   1
+B_2
+                                  00001480  00001487         8   2
+R_2
+                                  00001488  00001488         0   1
+B
+                                  00001488  00001bb3       72c   4
+R
+                                  00001bb4  00003d53      21a0   4
+$ADDR_C_120040
+                                  00120040  00120043         4   1
+$ADDR_C_120048
+                                  00120048  0012004b         4   1
+$ADDR_C_120050
+                                  00120050  0012006f        20   1
+$ADDR_C_120090
+                                  00120090  00120093         4   1
+$ADDR_C_1200A0
+                                  001200a0  001200a3         4   1
+PResetPRG
+                                  fff80000  fff80063        64   1
+C_1
+                                  fff80064  fff80135        d2   1
+C_2
+                                  fff80136  fff8033d       208   2
+C
+                                  fff80340  fff803e7        a8   4
+C$DSEC
+                                  fff803e8  fff8040b        24   4
+C$BSEC
+                                  fff8040c  fff80423        18   4
+C$VECT
+                                  fff80424  fff80823       400   4
+D_1
+                                  fff80824  fff80875        52   1
+D
+                                  fff80878  fff82a17      21a0   4
+D_2
+                                  fff82a18  fff82a18         0   1
+W
+                                  fff82a18  fff82a18         0   4
+W_1
+                                  fff82a18  fff82a27        10   1
+W_2
+                                  fff82a28  fff82a28         0   2
+L
+                                  fff82a28  fff82ad8        b1   4
+P
+                                  fff82ad9  fff85a66      2f8e   1
+EXCEPTVECT
+                                  ffffff80  fffffffb        7c   4
+RESETVECT
+                                  fffffffc  ffffffff         4   4

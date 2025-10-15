@@ -1,0 +1,6 @@
+-MAKEUD_LBG="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\HardwareDebug\\RX26TFCDFP_MTU34_interrupt_measurement_timer_lbg.ud" 
+-isa=rxv3 
+-lang=c99 
+-head=runtime,stdio,stdlib,string,new 
+-output="RX26TFCDFP_MTU34_interrupt_measurement_timer.lib" 
+-nologo

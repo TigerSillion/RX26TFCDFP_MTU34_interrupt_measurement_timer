@@ -1,0 +1,23 @@
+-isa=rxv3
+-MAKEUD="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\HardwareDebug\src\smc_gen\Config_PORT"
+-include="C:\Program Files (x86)\Renesas\RX\3_5_0\/include"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\r_pincfg"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\general"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\r_bsp"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\r_config"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\Config_MTU3_MTU4"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\Config_CMTW0"
+-include="C:\A_sw_workspace\e2s_workspace\e2workspace_202307\RX26TFCDFP_MTU34_interrupt_measurement_timer\src\smc_gen\Config_PORT"
+-define=TIMER_SAMPLE_NUM=500
+-asmopt=-bank
+-lang=c99
+-utf8
+-nomessage
+-output=obj
+-obj_path="src/smc_gen/Config_PORT"
+-debug
+-outcode=utf8
+-tfu=intrinsic
+-tfu_version=v2
+-nologo
