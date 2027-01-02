@@ -10,7 +10,7 @@
 
 ## 先接一根探头，暂时不用看代码
 
-![工作台连接示意：MCU、PB4、E2 Lite 与探头](docs/mtu-workbench.svg)
+![工作台连接示意：MCU、PB4、E2 Lite 与探头](docs/mtu-workbench-zh.svg)
 
 不必准备三相电机。工程已经把六路 MTU PWM 输出关闭，真正用来观察的外部波形只有 PB4。连接和条件如下：
 
@@ -84,11 +84,11 @@ PORTB.PODR.BIT.B4 = 0;
 
 每次中断只做一次采样，然后索引加一。到数组长度时不再采集，只置 `printf_flag`。因此不是在同一次中断里连续做 5+10+20 µs，而是相邻三次中断分别执行三种延时。
 
-![三个连续中断的 PB4 示意脉冲](docs/mtu-sampling-sequence.svg)
+![三个连续中断的 PB4 示意脉冲](docs/mtu-sampling-sequence-zh.svg)
 
 假设中断真的每 100 µs 来一次，设置 5/10/20 µs 的高脉冲会以 300 µs 为一组重复。图是理论时间表，不是仓库中测得的波形；真实高电平还加上代码开销。
 
-![PB4 和 start/stop 的位置关系](docs/mtu-timing.svg)
+![PB4 和 start/stop 的位置关系](docs/mtu-timing-zh.svg)
 
 这里我们有三只“秒表”：
 
@@ -104,7 +104,7 @@ PORTB.PODR.BIT.B4 = 0;
 
 翻到 [2025-08-13 的旧 ISR](trash/2025-08-13-18-10-46/src/smc_gen/Config_MTU3_MTU4/Config_MTU3_MTU4_user.c#L48-L126)，就能找到早期 README 的原型：每次中断先清零、启动 CMTW0，读取起点和终点，用 `stop - start`，换算 ns，结束后再停止清零。
 
-![两代计时方案对照](docs/mtu-timer-evolution.svg)
+![两代计时方案对照](docs/mtu-timer-evolution-zh.svg)
 
 | | 旧 CMTW0 方案（历史快照） | 当前 MTU3 方案 |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ PORTB.PODR.BIT.B4 = 0;
 
 我们通常把定时器想成一个一直递增的数字，比如从 100 数到 700，就是经过 600 格。但这里用的是 PWM 的上下数计数器。它像来回走的电梯，数值变小不代表时间倒流；只比较起点终点，可能漏掉中间折返的路程。
 
-![三种计数方向与差值错误](docs/mtu-counter-pitfalls.svg)
+![三种计数方向与差值错误](docs/mtu-counter-pitfalls-zh.svg)
 
 用三个虚构计数区间做心算（不是实际 MTU 波形）：
 
